@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Salaat · Small promo tile</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 440px; height: 280px; margin: 0; overflow: hidden; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .tile { position: relative; width: 440px; height: 280px; overflow: hidden; background: #174f42; color: #f8f7f3; }
+    .brand { position: absolute; top: 25px; left: 28px; display: flex; align-items: center; gap: 7px; font-size: 26px; font-weight: 750; letter-spacing: -1.1px; }
+    .brand img { width: 30px; height: 30px; }
+    .brand span { color: #bdd29f; }
+    h1 { position: absolute; top: 91px; left: 29px; margin: 0; font-family: Georgia, serif; font-size: 35px; font-weight: 400; line-height: 1.12; letter-spacing: -1px; }
+    .description { position: absolute; left: 30px; top: 188px; margin: 0; color: #d0dfc9; font-size: 12px; line-height: 1.7; }
+    .arch { position: absolute; top: 12px; right: -53px; width: 267px; height: 360px; border: 1px solid #ffffff18; border-radius: 150px 150px 0 0; transform: rotate(22deg); }
+    .arch.inner { top: 34px; right: -29px; width: 219px; }
+    .preview { position: absolute; top: 21px; left: 265px; width: 153px; height: 239px; overflow: hidden; background: #f8f7f3; border: 1px solid #ffffff45; border-radius: 11px; box-shadow: 0 12px 30px #062d2a4d; }
+    iframe { display: block; width: 380px; height: 600px; border: 0; transform: scale(.4); transform-origin: top left; pointer-events: none; }
+  </style>
+</head>
+<body>
+  <main class="tile" aria-label="Salaat prayer times promotional tile">
+    <div class="arch" aria-hidden="true"></div><div class="arch inner" aria-hidden="true"></div>
+    <div class="brand"><img src="../../icons/salaat.svg" alt="">salaat<span>.</span></div>
+    <h1>A moment<br>for prayer.</h1>
+    <p class="description">Local prayer times.<br>Right in your browser.</p>
+    <div class="preview"><iframe src="/store-demo.html?scene=1" title="Salaat popup with sample prayer times"></iframe></div>
+  </main>
+</body>
+</html>

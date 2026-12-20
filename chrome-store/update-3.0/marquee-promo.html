@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Salaat · Marquee promo tile</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 1400px; height: 560px; margin: 0; overflow: hidden; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .tile { position: relative; width: 1400px; height: 560px; overflow: hidden; background: #174f42; color: #f8f7f3; }
+    .brand { position: absolute; left: 80px; top: 49px; display: flex; align-items: center; gap: 10px; font-size: 40px; font-weight: 750; letter-spacing: -1.9px; }
+    .brand img { width: 47px; height: 47px; }
+    .brand span { color: #bdd29f; }
+    .eyebrow { position: absolute; left: 83px; top: 137px; font-size: 11px; font-weight: 600; letter-spacing: 3px; color: #c1d2ac; }
+    h1 { position: absolute; left: 80px; top: 171px; margin: 0; font-family: Georgia, serif; font-size: 79px; font-weight: 400; line-height: 1.04; letter-spacing: -2.8px; }
+    .description { position: absolute; left: 83px; top: 363px; margin: 0; font-size: 19px; line-height: 1.65; color: #cfdec7; }
+    .features { position: absolute; left: 83px; top: 466px; display: flex; gap: 12px; }
+    .pill { display: flex; align-items: center; gap: 8px; padding: 10px 15px; border: 1px solid #ffffff26; border-radius: 25px; background: #ffffff06; font-size: 12px; color: #e2ebd8; }
+    .pill::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: #b9ce96; }
+    .arch { position: absolute; top: -95px; left: 825px; width: 635px; height: 900px; border: 1px solid #ffffff16; border-radius: 325px 325px 0 0; transform: rotate(22deg); }
+    .arch.inner { left: 873px; top: -44px; width: 539px; }
+    .arch.innermost { left: 921px; top: 7px; width: 443px; }
+    .orb { position: absolute; left: 831px; top: 76px; width: 491px; height: 491px; background: radial-gradient(circle, #96b58015 0%, #96b58000 70%); border-radius: 50%; }
+    .preview { position: absolute; left: 950px; top: 46px; width: 298px; height: 468px; overflow: hidden; background: #f8f7f3; border: 1px solid #ffffff65; border-radius: 20px; box-shadow: 0 28px 70px #062c284d; }
+    iframe { display: block; width: 380px; height: 600px; border: 0; transform: scale(.782); transform-origin: top left; pointer-events: none; }
+    .detail { position: absolute; left: 735px; top: 255px; padding: 12px 18px; border: 1px solid #ffffff22; background: #1a5143; border-radius: 12px; box-shadow: 0 12px 25px #072f261f; font-size: 12px; color: #dbe6cf; display: flex; align-items: center; gap: 10px; }
+    .detail svg { width: 17px; height: 17px; fill: none; stroke: #b9ce96; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+</head>
+<body>
+  <main class="tile" aria-label="Salaat marquee promotional tile">
+    <div class="arch" aria-hidden="true"></div><div class="arch inner" aria-hidden="true"></div><div class="arch innermost" aria-hidden="true"></div><div class="orb" aria-hidden="true"></div>
+    <div class="brand"><img src="../../icons/salaat.svg" alt="">salaat<span>.</span></div>
+    <div class="eyebrow">YOUR DAILY PRAYER COMPANION</div>
+    <h1>A moment<br>for prayer.</h1>
+    <p class="description">Five daily prayers. A clear countdown.<br>A little more peace in your browser.</p>
+    <div class="features"><span class="pill">Local prayer times</span><span class="pill">Live countdown</span><span class="pill">Your calculation method</span></div>
+    <div class="preview"><iframe src="/store-demo.html?scene=1" title="Salaat popup with sample prayer times"></iframe></div>
+    <div class="detail"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Just a click away</div>
+  </main>
+</body>
+</html>

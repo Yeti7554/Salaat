@@ -2,6 +2,17 @@
 
 ---
 
+## V3.0
+- Redesigned the popup with a next-prayer card, live countdown, and a clearer daily schedule.
+- Added matching crescent icons and updated Chrome Store screenshots and promo tiles.
+- Replaced geocode.xyz with BigDataCloud's free browser API for city labels.
+- Fetch prayer times directly from device coordinates, independent of city lookup failures.
+- Added manual city/country entry, explicit location refresh, request timeouts, and rate-limit cooldowns.
+- Cache schedules by location, date, and calculation method; preserve existing method preferences.
+- Handle tomorrow's Fajr, timezone differences, and daylight saving changes.
+
+---
+
 ## V2.0
 - **Release Highlights**: New UI.
 - **Changes**: 

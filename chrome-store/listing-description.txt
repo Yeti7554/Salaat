@@ -1,0 +1,30 @@
+A moment for prayer. Stay on top of your Salaat with local prayer times, a live countdown, and a calm, clear view of your day—all a click away in your browser.
+
+What's new in Salaat 3.0
+
+A redesigned popup, more reliable location detection, and the freedom to enter your city manually.
+
+Features
+
+• Your daily schedule: View Fajr, Dhuhr, Asr, Maghrib, Isha, and sunrise in one place.
+• Know what's next: See the upcoming prayer and a live countdown, including tomorrow's Fajr after Isha.
+• Automatic or manual location: Use your device's location with permission, or enter a city and country yourself.
+• Seven calculation methods: Choose the method that fits your practice. Your selection is saved for next time.
+• Saved prayer times: Previously loaded schedules for the same day, location, and calculation method remain available when your connection is interrupted.
+• Local time awareness: Prayer times and countdowns follow your selected location's timezone.
+
+Your privacy
+
+Salaat saves your location, calculation preference, and prayer schedules locally in your browser. Automatic mode sends coordinates to Aladhan for prayer times and to BigDataCloud for city-name lookup. Manual mode sends your chosen city and country to Aladhan. These providers handle requests under their own privacy policies. Salaat has no application backend or analytics.
+
+Our source code is open for review:
+https://github.com/Yeti7554/Salaat
+
+Free to use
+
+Salaat is free. If you would like to support continued development, use the Support Salaat link inside the extension to make an optional donation.
+
+Share your feedback
+
+If Salaat helps you stay on top of your prayers, please leave a review. Suggestions and feedback are welcome:
+https://forms.gle/2ME4Aq1DxfaecRda6
